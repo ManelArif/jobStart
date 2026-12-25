@@ -1,0 +1,113 @@
+/* Thème commun aux 3 étudiants */
+
+/* tous les éléments de la page */
+* {
+  box-sizing: border-box;
+}
+html {
+  scroll-behavior: smooth;
+}
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: aliceblue;
+  color: navy;
+  line-height: 1.5;
+}
+a {
+  color: blue;
+}
+
+.barre {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  background: white;
+  padding: 14px;
+}
+.logo {
+  color: navy;
+  font-size: 24px;
+  font-weight: bold;
+  text-decoration: none;
+}
+.liens a {
+  color: navy;
+  font-weight: bold;
+  text-decoration: none;
+  margin-right: 16px;
+}
+.liens a:hover {
+  color: blue;
+}
+.liens a.actif {
+  color: blue;
+}
+
+.bouton {
+  display: inline-block;
+  background: blue;
+  color: white;
+  font-weight: bold;
+  border-radius: 8px;
+  padding: 8px 16px;
+  text-decoration: none;
+}
+/* Quand la souris passe sur un bouton, son fond devient bleu foncé */
+.bouton:hover {
+  background: navy;
+}
+
+.carte {
+  background: white;
+  border: 1px solid lightblue;
+  border-radius: 12px;
+  padding: 20px;
+}
+
+.page {
+  max-width: 1100px;
+  margin: auto;
+  padding: 16px;
+}
+
+/* Active la disposition en grille, avec 16px entre les éléments */
+.grille {
+  display: grid;
+  gap: 16px;
+}
+/* diviser une grille en deux colonnes de même largeur */
+.deux {
+  grid-template-columns: 1fr 1fr;
+}
+.trois {
+  grid-template-columns: 1fr 1fr 1fr;
+}
+.quatre {
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+}
+
+/* Pied de page : éléments côte à côte, fond bleu foncé, texte blanc */
+.pied {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  background: navy;
+  color: white;
+  padding: 20px;
+  margin-top: 30px;
+}
+/* Liens du pied de page : blancs, non soulignés et espacés */
+.pied a {
+  color: white;
+  text-decoration: none;
+  margin-right: 10px;
+}
+
+/* Sur un écran de 800px ou moins (téléphone), les grilles ont 1 seule colonne */
+@media (max-width: 800px) {
+  .deux, .trois, .quatre {
+    grid-template-columns: 1fr;
+  }
+}

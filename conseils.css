@@ -1,0 +1,96 @@
+/* Page Conseils */
+section {
+  margin-bottom: 36px;
+}
+h2 {
+  font-size: 22px;
+}
+
+.banniere {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  background: lavender;
+  border-radius: 14px;
+  padding: 30px;
+}
+.banniere div {
+  width: 400px;
+}
+.banniere h1 {
+  font-size: 32px;
+}
+.banniere span {
+  color: blue;
+}
+
+.illustration {
+  text-align: center;
+  font-size: 60px;
+}
+.grand {
+  font-size: 90px;
+}
+.icone {
+  display: block;
+  font-size: 32px;
+}
+
+.carte {
+  text-align: center;
+}
+.carte h3 {
+  font-size: 16px;
+}
+.raccourci {
+  display: block;
+  text-decoration: none;
+  font-weight: bold;
+  background: lavender;
+}
+
+ol {
+  text-align: left;
+}
+.exemple-cv {
+  border-left: 4px solid blue;
+  background: aliceblue;
+  padding: 16px;
+}
+
+details {
+  margin-bottom: 10px;
+}
+summary {
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.puces span {
+  display: inline-block;
+  background: lavender;
+  border-radius: 30px;
+  padding: 8px 16px;
+  margin: 5px;
+}
+
+.orientation {
+  background: lavender;
+  border-radius: 14px;
+  padding: 24px;
+  text-align: center;
+}
+
+.tableau {
+  overflow-x: auto;
+  text-align: left;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+th, td {
+  border-bottom: 1px solid lightblue;
+  padding: 8px;
+}
